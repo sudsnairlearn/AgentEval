@@ -1,0 +1,9 @@
+# Evaluation harness dependencies (in addition to the Week 3 agent's own requirements).
+# Install both:  pip install -r ../week3proj/competitor-analysis-agent/requirements.txt
+#                pip install -r requirements-eval.txt
+langsmith>=0.1.100
+langchain-openai>=0.2.0
+langchain-core>=0.3.0
+openpyxl>=3.1.0
+pydantic>=2.7.0
+python-docx>=1.1.0

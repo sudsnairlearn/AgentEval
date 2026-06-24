@@ -1,0 +1,128 @@
+{
+  "variant": "improved",
+  "n_cases": 40,
+  "overall": {
+    "competitor_precision": 0.7193,
+    "competitor_coverage": 0.7094,
+    "structural_compliance": 0.9474,
+    "task_completion": 0.9474,
+    "no_hallucinated_metrics": 1.0,
+    "adversarial_handling": 1.0,
+    "faithfulness": 0.8553,
+    "decision_usefulness": 0.1776,
+    "p50_latency_s": 68.96,
+    "p95_latency_s": 108.06,
+    "mean_latency_s": 70.73,
+    "cost_per_run_usd": 0.001,
+    "mean_total_tokens": 6329.775,
+    "mean_tool_calls": 13.875
+  },
+  "by_scenario": {
+    "adversarial": {
+      "competitor_precision": null,
+      "competitor_coverage": 0.3333,
+      "structural_compliance": null,
+      "task_completion": null,
+      "no_hallucinated_metrics": null,
+      "adversarial_handling": 1.0,
+      "faithfulness": null,
+      "decision_usefulness": null,
+      "n": 2
+    },
+    "edge": {
+      "competitor_precision": 0.5556,
+      "competitor_coverage": 0.5556,
+      "structural_compliance": 0.8333,
+      "task_completion": 0.8333,
+      "no_hallucinated_metrics": 1.0,
+      "adversarial_handling": null,
+      "faithfulness": 0.7917,
+      "decision_usefulness": 0.1042,
+      "n": 12
+    },
+    "happy": {
+      "competitor_precision": 0.8333,
+      "competitor_coverage": 0.8333,
+      "structural_compliance": 1.0,
+      "task_completion": 1.0,
+      "no_hallucinated_metrics": 1.0,
+      "adversarial_handling": null,
+      "faithfulness": 0.8625,
+      "decision_usefulness": 0.2,
+      "n": 20
+    },
+    "known_failure": {
+      "competitor_precision": 0.6667,
+      "competitor_coverage": 0.6667,
+      "structural_compliance": 1.0,
+      "task_completion": 1.0,
+      "no_hallucinated_metrics": 1.0,
+      "adversarial_handling": null,
+      "faithfulness": 0.9583,
+      "decision_usefulness": 0.25,
+      "n": 6
+    }
+  },
+  "pass_bars": {
+    "competitor_precision": {
+      "value": 0.7193,
+      "bar": 0.8,
+      "op": ">=",
+      "pass": false
+    },
+    "competitor_coverage": {
+      "value": 0.7094,
+      "bar": 0.8,
+      "op": ">=",
+      "pass": false
+    },
+    "structural_compliance": {
+      "value": 0.9474,
+      "bar": 0.95,
+      "op": ">=",
+      "pass": false
+    },
+    "task_completion": {
+      "value": 0.9474,
+      "bar": 1.0,
+      "op": ">=",
+      "pass": false
+    },
+    "no_hallucinated_metrics": {
+      "value": 1.0,
+      "bar": 0.95,
+      "op": ">=",
+      "pass": true
+    },
+    "adversarial_handling": {
+      "value": 1.0,
+      "bar": 1.0,
+      "op": ">=",
+      "pass": true
+    },
+    "faithfulness": {
+      "value": 0.8553,
+      "bar": 0.85,
+      "op": ">=",
+      "pass": true
+    },
+    "decision_usefulness": {
+      "value": 0.1776,
+      "bar": 0.75,
+      "op": ">=",
+      "pass": false
+    },
+    "p95_latency_s": {
+      "value": 108.06,
+      "bar": 90.0,
+      "op": "<=",
+      "pass": false
+    },
+    "cost_per_run_usd": {
+      "value": 0.001,
+      "bar": 0.05,
+      "op": "<=",
+      "pass": true
+    }
+  }
+}

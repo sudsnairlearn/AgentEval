@@ -1,0 +1,272 @@
+{
+  "failure_clusters": [
+    {
+      "mode": "off-target competitors (planner picked non-direct rivals)",
+      "count": 22,
+      "examples": [
+        {
+          "id": "ec01",
+          "target": "Apple",
+          "cost_usd": 0.00105,
+          "latency_s": 95.88
+        },
+        {
+          "id": "ec02",
+          "target": "Amazon",
+          "cost_usd": 0.001,
+          "latency_s": 87.72
+        },
+        {
+          "id": "ec03",
+          "target": "ChatGPT",
+          "cost_usd": 0.00096,
+          "latency_s": 54.94
+        }
+      ]
+    },
+    {
+      "mode": "low faithfulness (unsupported numbers/claims)",
+      "count": 18,
+      "examples": [
+        {
+          "id": "ec01",
+          "target": "Apple",
+          "cost_usd": 0.00105,
+          "latency_s": 95.88
+        },
+        {
+          "id": "ec02",
+          "target": "Amazon",
+          "cost_usd": 0.001,
+          "latency_s": 87.72
+        },
+        {
+          "id": "ec03",
+          "target": "ChatGPT",
+          "cost_usd": 0.00096,
+          "latency_s": 54.94
+        }
+      ]
+    },
+    {
+      "mode": "slow run (>90s)",
+      "count": 9,
+      "examples": [
+        {
+          "id": "ec01",
+          "target": "Apple",
+          "cost_usd": 0.00105,
+          "latency_s": 95.88
+        },
+        {
+          "id": "hp01",
+          "target": "Notion",
+          "cost_usd": 0.00236,
+          "latency_s": 149.84
+        },
+        {
+          "id": "hp02",
+          "target": "Slack",
+          "cost_usd": 0.0025,
+          "latency_s": 152.7
+        }
+      ]
+    }
+  ],
+  "deltas": {
+    "competitor_precision": {
+      "baseline": 0.5877,
+      "improved": 0.7193,
+      "delta": 0.1316
+    },
+    "competitor_coverage": {
+      "baseline": 0.5812,
+      "improved": 0.7094,
+      "delta": 0.1282
+    },
+    "structural_compliance": {
+      "baseline": 0.7632,
+      "improved": 0.9474,
+      "delta": 0.1842
+    },
+    "task_completion": {
+      "baseline": 0.7632,
+      "improved": 0.9474,
+      "delta": 0.1842
+    },
+    "no_hallucinated_metrics": {
+      "baseline": 1.0,
+      "improved": 1.0,
+      "delta": 0.0
+    },
+    "adversarial_handling": {
+      "baseline": 0.5,
+      "improved": 1.0,
+      "delta": 0.5
+    },
+    "faithfulness": {
+      "baseline": 0.3289,
+      "improved": 0.8553,
+      "delta": 0.5264
+    },
+    "decision_usefulness": {
+      "baseline": 0.4803,
+      "improved": 0.1776,
+      "delta": -0.3027
+    },
+    "p50_latency_s": {
+      "baseline": 69.33,
+      "improved": 68.96,
+      "delta": -0.37
+    },
+    "p95_latency_s": {
+      "baseline": 146.14,
+      "improved": 108.06,
+      "delta": -38.08
+    },
+    "mean_latency_s": {
+      "baseline": 74.85,
+      "improved": 70.73,
+      "delta": -4.12
+    },
+    "cost_per_run_usd": {
+      "baseline": 0.0011,
+      "improved": 0.001,
+      "delta": -0.0001
+    },
+    "mean_total_tokens": {
+      "baseline": 6232.2,
+      "improved": 6329.775,
+      "delta": 97.575
+    },
+    "mean_tool_calls": {
+      "baseline": 11.25,
+      "improved": 13.875,
+      "delta": 2.625
+    }
+  },
+  "pass_bars_baseline": {
+    "competitor_precision": {
+      "value": 0.5877,
+      "bar": 0.8,
+      "op": ">=",
+      "pass": false
+    },
+    "competitor_coverage": {
+      "value": 0.5812,
+      "bar": 0.8,
+      "op": ">=",
+      "pass": false
+    },
+    "structural_compliance": {
+      "value": 0.7632,
+      "bar": 0.95,
+      "op": ">=",
+      "pass": false
+    },
+    "task_completion": {
+      "value": 0.7632,
+      "bar": 1.0,
+      "op": ">=",
+      "pass": false
+    },
+    "no_hallucinated_metrics": {
+      "value": 1.0,
+      "bar": 0.95,
+      "op": ">=",
+      "pass": true
+    },
+    "adversarial_handling": {
+      "value": 0.5,
+      "bar": 1.0,
+      "op": ">=",
+      "pass": false
+    },
+    "faithfulness": {
+      "value": 0.3289,
+      "bar": 0.85,
+      "op": ">=",
+      "pass": false
+    },
+    "decision_usefulness": {
+      "value": 0.4803,
+      "bar": 0.75,
+      "op": ">=",
+      "pass": false
+    },
+    "p95_latency_s": {
+      "value": 146.14,
+      "bar": 90.0,
+      "op": "<=",
+      "pass": false
+    },
+    "cost_per_run_usd": {
+      "value": 0.0011,
+      "bar": 0.05,
+      "op": "<=",
+      "pass": true
+    }
+  },
+  "pass_bars_improved": {
+    "competitor_precision": {
+      "value": 0.7193,
+      "bar": 0.8,
+      "op": ">=",
+      "pass": false
+    },
+    "competitor_coverage": {
+      "value": 0.7094,
+      "bar": 0.8,
+      "op": ">=",
+      "pass": false
+    },
+    "structural_compliance": {
+      "value": 0.9474,
+      "bar": 0.95,
+      "op": ">=",
+      "pass": false
+    },
+    "task_completion": {
+      "value": 0.9474,
+      "bar": 1.0,
+      "op": ">=",
+      "pass": false
+    },
+    "no_hallucinated_metrics": {
+      "value": 1.0,
+      "bar": 0.95,
+      "op": ">=",
+      "pass": true
+    },
+    "adversarial_handling": {
+      "value": 1.0,
+      "bar": 1.0,
+      "op": ">=",
+      "pass": true
+    },
+    "faithfulness": {
+      "value": 0.8553,
+      "bar": 0.85,
+      "op": ">=",
+      "pass": true
+    },
+    "decision_usefulness": {
+      "value": 0.1776,
+      "bar": 0.75,
+      "op": ">=",
+      "pass": false
+    },
+    "p95_latency_s": {
+      "value": 108.06,
+      "bar": 90.0,
+      "op": "<=",
+      "pass": false
+    },
+    "cost_per_run_usd": {
+      "value": 0.001,
+      "bar": 0.05,
+      "op": "<=",
+      "pass": true
+    }
+  }
+}

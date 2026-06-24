@@ -1,0 +1,52 @@
+# ───────────────────────── Secrets (never commit) ─────────────────────────
+# Contains real NEBIUS / TAVILY / LANGSMITH API keys.
+eval.config.env
+*.env
+!*.env.example
+.env
+.env.*
+
+# ───────────────────────── Python ─────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ───────────────────────── Node ─────────────────────────
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# ───────────────────── Office temp / lock files ─────────────────────
+~$*.docx
+~$*.pptx
+~$*.xlsx
+.~lock.*#
+*.tmp
+
+# ─────────────── Render / QA artifacts (regenerated on demand) ───────────────
+# PDFs and slide/page images produced when converting docx/pptx for preview.
+*.pdf
+slide-*.jpg
+slide-*.png
+pg-*.jpg
+lp-*.jpg
+cap-*.jpg
+chk-*.jpg
+
+# ───────────────────────── OS cruft ─────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─────────────────────────────────────────────────────────────────────────
+# Intentionally TRACKED (do not ignore) — these are deliverables:
+#   reports/Week4_Evaluation_Report.docx, reports/LangSmith_Playbook.md
+#   reports/generate_report.js, reports/make_figures.py, reports/figures/*.png
+#   golden_dataset/*  ·  evals/*  ·  results/*  ·  Week4_Eval_Deck.pptx  ·  loomprompt.docx
+# Tip: commit a sanitized copy as eval.config.env.example so others know the keys to set.
